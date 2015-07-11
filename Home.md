@@ -1,0 +1,1 @@
+[http://www.gongnews.net/npl-workers-lmc-is-most-fraudulent-organisation-in-nigeria-tuc/](http://www.gongnews.net/npl-workers-lmc-is-most-fraudulent-organisation-in-nigeria-tuc/)Welcome to the Fraudulent-Nigerian-League wiki!
